@@ -70,11 +70,13 @@
 - 3거래일 이동평균 감성 점수와 주가 비교
 
 ### ⚙️ 자동화 및 운영
+
 **1차: AWS 기반 서비스 구축**
 - Apache Airflow를 활용한 뉴스 수집 및 분석 파이프라인 자동화
 - Docker 기반 서비스 컨테이너화 및 운영
 - GitHub Actions를 활용한 CI/CD 구축
 - AWS EC2 및 RDS를 활용한 서비스 배포
+
 **2차: 배포 환경 개선 및 비용 최적화**
 - FastAPI 서버를 Render로 이전하여 API 서버 배포 환경 개선
 - Streamlit 대시보드를 Streamlit Community Cloud로 분리 배포
